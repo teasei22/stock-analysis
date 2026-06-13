@@ -1,0 +1,6 @@
+node_modules/
+.env
+dist/
+data/screener-cache.json
+data/screener-cache.json.tmp
+web/public/data/screener-cache.json.tmp
